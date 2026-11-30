@@ -1,0 +1,8 @@
+{
+  "name": "NEXHOOD — Next Generation Neighborhood",
+  "description": "Local-first hyperlocal neighbourhood platform powered by Dexie.js IndexedDB, Leaflet + OpenStreetMap, local demo authentication, and MITRA Demo Mode.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
